@@ -1,10 +1,11 @@
 # Prepare OpenCost for offline installation
 
-New official Hub releases include OpenCost Helm chart `2.5.34` and exporter
-`1.121.4` for Linux `amd64` and `arm64` in the bundled Agent catalog. The DEB and
-RPM packages and the Hub container image used by Helm and Docker Compose all
-use this catalog. On Hub `v0.1.4`, supply a private catalog using the steps
-below or upgrade to a release that includes OpenCost.
+Official Hub releases starting with v0.1.5 bundle OpenCost in the Agent catalog.
+The catalog includes OpenCost Helm chart `2.5.34` and exporter `1.121.4` for
+Linux `amd64` and `arm64`. The DEB and RPM packages and the Hub container
+image used by Helm and Docker Compose all use this catalog. On Hub `v0.1.4`,
+supply a private catalog using the steps below or upgrade to a release that
+includes OpenCost.
 
 When you connect a cluster, enrollment prepares a cluster-specific package.
 OpenCost deploys once an authorized user confirms **Install OpenCost** on the

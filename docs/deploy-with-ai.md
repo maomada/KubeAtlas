@@ -8,7 +8,7 @@ Share this [raw Markdown runbook](https://raw.githubusercontent.com/maomada/Kube
 
 ## 1. Choose how to deploy Hub
 
-Use a Linux `amd64` or `arm64` host or node. Pick a version from [GitHub Releases](https://github.com/maomada/KubeAtlas/releases/latest) and confirm it provides the required artifacts for your method. Keep the Hub, chart, and Agent artifacts on the same release version.
+Use a Linux `amd64` or `arm64` host or node. For a new deployment, use the [latest stable release](https://github.com/maomada/KubeAtlas/releases/latest). Keep the Hub, chart, and Agent artifacts on the same release version.
 
 | Deployment method | What to prepare |
 | --- | --- |
@@ -29,7 +29,7 @@ For an existing Hub, keep its listener, state location, and credentials, and tak
 
 Use the package for your Linux architecture. With the complete package, `apt` or `dnf` installs the Hub binary, systemd service, and matching Agent catalog in one operation. Follow the [package installation guide](packaging.md#install) to set the HTTPS origin, read the one-time setup code, and confirm that the service is ready.
 
-For v0.1.3, follow its [versioned deployment guide](https://github.com/maomada/KubeAtlas/blob/v0.1.3/docs/deploy-with-ai.md#install-from-the-release-bundle). Before replacing an existing service, check the [package upgrade and migration guide](packaging.md#upgrade-and-migration).
+Before replacing an existing service, check the [package upgrade and migration guide](packaging.md#upgrade-and-migration).
 
 <a name="5-connect-a-cluster"></a>
 
@@ -39,7 +39,7 @@ For v0.1.3, follow its [versioned deployment guide](https://github.com/maomada/K
 2. In the intended organization, select **Clusters → Connect cluster** (`集群 → 连接集群`). Check `kubectl config current-context` on the registration host and run the generated command. Confirm the displayed cluster identity, then approve its matching code in Hub.
 3. Confirm the cluster is **Connected** in Hub and open nodes or namespaces to verify access. Report the Hub version, Agent version, and connected cluster ID. [Registration prerequisites and recovery](hub-agent-onboarding.md#bootstrap-a-new-cluster)
 
-New official Hub releases include the OpenCost offline chart and exporter. When connecting a cluster, the installer checks for a compatible Prometheus and prepares the offline package. Leave the final **Install OpenCost** action on the Cost page for the operator to confirm. [Prometheus requirements and existing Agents](opencost-offline.md)
+Official Hub releases starting with v0.1.5 include the OpenCost offline chart and exporter. When connecting a cluster, the installer checks for a compatible Prometheus and prepares the offline package. Leave the final **Install OpenCost** action on the Cost page for the operator to confirm. [Prometheus requirements and existing Agents](opencost-offline.md)
 
 <a name="manual-hub-setup"></a>
 <a name="4-prepare-agent-artifacts-manually"></a>

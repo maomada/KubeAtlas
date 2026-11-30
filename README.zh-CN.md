@@ -34,16 +34,18 @@ flowchart TB
 
 ## 部署 Hub
 
-从 [v0.1.4](https://github.com/maomada/KubeAtlas/releases/tag/v0.1.4) 起，Linux 安装包内置 systemd 服务和同版本 Agent 离线包。按发行版和 CPU 架构下载一个安装包即可。
+从[最新发布页](https://github.com/maomada/KubeAtlas/releases/latest)下载对应 Linux 发行版和架构（`amd64` 或 `arm64`）的安装包。安装包内置 systemd 服务和同版本 Agent 离线包。
 
-| Linux 发行版 | `amd64` 安装示例 |
+| Linux 发行版 | 安装命令 |
 | --- | --- |
-| Debian 或 Ubuntu | `sudo apt install ./kubeatlas-portal_0.1.4_linux_amd64.deb` |
-| RPM 系发行版 | `sudo dnf install ./kubeatlas-portal_0.1.4_linux_amd64.rpm` |
+| Debian 或 Ubuntu | `sudo apt install ./PACKAGE.deb` |
+| RPM 系发行版 | `sudo dnf install ./PACKAGE.rpm` |
+
+将命令里的示例文件名换成实际下载的文件名。
 
 Hub 服务默认监听 `127.0.0.1:1333`。配置集群可访问的 HTTPS 地址，然后在浏览器用一次性设置码创建平台管理员。[Linux 配置和升级指南](docs/packaging.md#configure-https)
 
-[Helm](deploy/helm/kubeatlas-portal/README.md) · [Docker Compose](deploy/compose/README.md) · [v0.1.3 部署指南](https://github.com/maomada/KubeAtlas/blob/v0.1.3/docs/deploy-with-ai.md)
+[Linux 安装包](docs/packaging.md#install) · [Helm](deploy/helm/kubeatlas-portal/README.md) · [Docker Compose](deploy/compose/README.md)
 
 ## 接入集群
 
