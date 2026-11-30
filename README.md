@@ -34,16 +34,18 @@ flowchart TB
 
 ## Deploy Hub
 
-Starting with [v0.1.4](https://github.com/maomada/KubeAtlas/releases/tag/v0.1.4), each Linux package includes the systemd service and the matching offline Agent catalog. Download one package for your distribution and architecture.
+Download the package for your Linux distribution and architecture (`amd64` or `arm64`) from the [latest release](https://github.com/maomada/KubeAtlas/releases/latest). Each package includes the systemd service and the matching offline Agent catalog.
 
-| Linux distribution | Install command for `amd64` |
+| Linux distribution | Install command |
 | --- | --- |
-| Debian or Ubuntu | `sudo apt install ./kubeatlas-portal_0.1.4_linux_amd64.deb` |
-| RPM-based | `sudo dnf install ./kubeatlas-portal_0.1.4_linux_amd64.rpm` |
+| Debian or Ubuntu | `sudo apt install ./PACKAGE.deb` |
+| RPM-based | `sudo dnf install ./PACKAGE.rpm` |
+
+Replace the example filename with the file you downloaded.
 
 The packaged service listens on `127.0.0.1:1333` by default. Configure an HTTPS address reachable by your clusters, then use the one-time setup code to create the first administrator in your browser. [Linux setup and upgrades](docs/packaging.md#configure-https)
 
-[Helm](deploy/helm/kubeatlas-portal/README.md) · [Docker Compose](deploy/compose/README.md) · [v0.1.3 deployment guide](https://github.com/maomada/KubeAtlas/blob/v0.1.3/docs/deploy-with-ai.md)
+[Linux packages](docs/packaging.md#install) · [Helm](deploy/helm/kubeatlas-portal/README.md) · [Docker Compose](deploy/compose/README.md)
 
 ## Connect a cluster
 

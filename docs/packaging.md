@@ -1,12 +1,10 @@
 # KubeAtlas Hub Linux packages
 
-Complete `kubeatlas-portal` packages for Linux `amd64` and `arm64` include a systemd service and the same-version Agent catalog. The catalog contains the Agent installer, Helm chart, and images that Hub serves when you connect a cluster. New releases also bundle the [OpenCost offline chart and exporter](opencost-offline.md).
-
-These steps apply to the complete packages built from this source. For the published v0.1.3 packages, use the [v0.1.3 installation guide](https://github.com/maomada/KubeAtlas/blob/v0.1.3/docs/deploy-with-ai.md#install-from-the-release-bundle).
+Complete `kubeatlas-portal` packages for Linux `amd64` and `arm64` include a systemd service and the same-version Agent catalog. The catalog contains the Agent installer, Helm chart, and images that Hub serves when you connect a cluster. Packages starting with v0.1.5 also bundle the [OpenCost offline chart and exporter](opencost-offline.md).
 
 ## Install
 
-Download the package that matches your distribution and architecture from [GitHub Releases](https://github.com/maomada/KubeAtlas/releases). Check its SHA-256 against the release's `checksums.txt`. Use the actual release version in the filename and substitute `arm64` for `amd64` on an ARM64 host.
+Download the package that matches your distribution and architecture from the [latest stable release](https://github.com/maomada/KubeAtlas/releases/latest). Check its SHA-256 against the release's `checksums.txt`. Use the actual release version in the filename and substitute `arm64` for `amd64` on an ARM64 host.
 
 On Debian or Ubuntu, install the DEB.
 
